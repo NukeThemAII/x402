@@ -1,0 +1,16 @@
+{
+  "name": "@a2a-x402/merchant",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@a2a-x402/shared": "0.0.0",
+    "a2a-x402": "^0.0.8",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.12.1",
+    "express": "^4.19.2",
+    "pino": "^9.0.0",
+    "pino-pretty": "^11.0.0",
+    "zod": "^3.23.8"
+  }
+}
